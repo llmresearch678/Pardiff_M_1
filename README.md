@@ -1,5 +1,5 @@
 PARDiff: An Order-Agnostic Autoregressive Diffusion Model for Graph Generation
-This repository provides the official PyTorch implementation of:
+This repository provides the official PyTorch implementation of Pardiff.
 
 🧠 Overview
 PARDiff is a novel hybrid graph generative framework that integrates the strengths of autoregressive modeling and discrete diffusion processes in a unified and order-agnostic manner.
